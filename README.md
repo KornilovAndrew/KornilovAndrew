@@ -1,16 +1,27 @@
-## Hi there 👋
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=28&pause=1000&color=FFFFFF&center=true&vCenter=true&width=650&lines=Hello%2C+I'm+Sh4rk!;Game+Development;Software+Engineering;" />
+</div>
 
-<!--
-**KornilovAndrew/KornilovAndrew** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+**Hobbyist Developer**
+* 🚀 Game Development - *building indie game*
+* ⚙️ Software Engineering - *building small test projects and coding experiments for fun and practice*
+* 🤝 Contributing - *helping improve open-source projects and learning along the way
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+**Tech Stack**
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=unreal,unity,cpp,cs,java,js,ts,py,html,css" />
+</p>
+
+---
+
+**Activity and Stats**
+<div>
+  <img src="https://streak-stats.demolab.com?user=KornilovAndrew&theme=github-dark-blue" />
+</div>
+
+---
+
