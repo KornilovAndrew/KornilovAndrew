@@ -7,7 +7,7 @@
 **Hobbyist Developer**
 * 🚀 Game Development - *building indie game*
 * ⚙️ Software Engineering - *building small test projects and coding experiments for fun and practice*
-* 🤝 Contributing - *helping improve open-source projects and learning along the way
+* 🤝 Contributing - *helping improve open-source projects and learning along the way*
 
 ---
 
