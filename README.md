@@ -18,7 +18,7 @@
 
 **Tech Stack**
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=unreal,unity,robloxstudio,cpp,cs,java,rust,js,ts,py,html,css,lua" />
+  <img src="https://skillicons.dev/icons?i=unreal,unity,robloxstudio,cpp,cs,java,rust,lua,python,html,css,js,ts" />
 </p>
 
 ---
