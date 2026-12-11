@@ -18,7 +18,7 @@
 
 **Tech Stack**
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=unreal,unity,cpp,cs,java,rust,js,ts,py,html,css" />
+  <img src="https://skillicons.dev/icons?i=unreal,unity,cpp,cs,java,rust,js,ts,py,html,css,lua" />
 </p>
 
 ---
